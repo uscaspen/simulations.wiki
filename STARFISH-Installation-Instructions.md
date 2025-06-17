@@ -1,4 +1,4 @@
-# Setting Up STARFISH On Local Device
+Setting Up STARFISH On Local Device
 (mainly written for Windows)
 
 1. Create folder named 'STARFISH'.
