@@ -2,7 +2,7 @@ Setting Up STARFISH On Local Device
 (mainly written for Windows)
 
 1. Create folder named 'STARFISH'.
-2. Download Starfish files to 'STARFISH' folder: [link here](https://www.particleincell.com/files/starfish/jar/starfish.jar1).
+2. Download Starfish files to 'STARFISH' folder: [link here](https://www.particleincell.com/files/starfish/jar/starfish.jar).
 2. Download Java (at least Java 16 and newer): [link here](https://www.oracle.com/java/technologies/downloads/#jdk17-windows).
 3. Download Starfish simulation files to 'STARFISH' folder from: [link here](https://github.com/uscaspen/simulations).\
 a. boundaries.xml\
